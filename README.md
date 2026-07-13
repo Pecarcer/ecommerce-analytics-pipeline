@@ -123,9 +123,3 @@ Documentación interactiva disponible en `http://localhost:8000/docs`
 > 12.5 days represents the main area for improvement..."*
 
 ---
-
-## Próximos pasos
-
-- [ ] Dashboard visual con Streamlit o Metabase
-- [ ] Carga de KPIs a Snowflake
-- [ ] Orquestación con Apache Airflow
